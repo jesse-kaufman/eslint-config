@@ -37,8 +37,6 @@ In the root of the project, run:
 ```bash
 # Core dependencies
 npm i -D eslint @eslint/js globals jsdom
-# Coding style linting
-npm i -D @stylistic/eslint-plugin
 # Import linting (including import order)
 npm i -D eslint-plugin-import
 # Resolves import aliases/paths in tsconfig.json
@@ -231,8 +229,6 @@ in eslint.config.js in the corresponding workspace configuration. For example:
       - _Enforces newline between certain elements for improved legibility_
     - **JSDoc Overrides:**
       - _Disables `@file` requirement for SFCs_
-    - **Icon Component Overrides:**
-      - _Disables `@stylistic/max-line` for icon components containing SVG code_
     - **Composable Overrides:**
       - _Disables `max-lines-per-function` for composables_
 - **420_javascript.js**:

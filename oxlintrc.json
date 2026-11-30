@@ -2,7 +2,6 @@
   "$schema": "./node_modules/oxlint/configuration_schema.json",
   "plugins": ["import", "unicorn", "typescript", "vue", "jsdoc", "promise"],
   "jsPlugins": [
-    "@stylistic/eslint-plugin",
     {
       "name": "jsdoc-js",
       "specifier": "eslint-plugin-jsdoc"
@@ -361,13 +360,6 @@
     ],
     "class-methods-use-this": "error",
     "default-param-last": "error",
-
-    // ---------------------------------------
-    // STYLISTIC RULES
-    // ---------------------------------------
-
-    "@stylistic/max-len": "off",
-    "@stylistic/brace-style": ["error", "1tbs"],
 
     // ---------------------------------------
     // UNICORN RULES
@@ -777,17 +769,6 @@
       "rules": {
         "no-magic-numbers": "off",
         "typescript/prefer-nullish-coalescing": "off"
-      }
-    },
-
-    // ---------------------------------------
-    // VUE ICON COMPONENT OVERRIDES
-    // ---------------------------------------
-
-    {
-      "files": ["**/Icons/**/*.vue"],
-      "rules": {
-        "@stylistic/max-len": "off"
       }
     },
 
