@@ -74,7 +74,7 @@ const buildConfig = (workspaces = []) => [
       // Import Plugin Rules
       // ============================================
       "import-x/no-useless-path-segments": "warn",
-      "import-x/extensions": ["warn", "never", { vue: "always" }],
+      "import-x/extensions": ["warn", "never", { vue: "always", md: "always" }],
     },
   },
 
@@ -123,6 +123,7 @@ const buildConfig = (workspaces = []) => [
           js: "always",
           ts: "never",
           vue: "always",
+          md: "always",
         },
       ],
     },
